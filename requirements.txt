@@ -1,9 +1,0 @@
-pillow
-easyocr
-yake
-keybert
-sentence-transformers
-duckduckgo-search
-pandas
-streamlit
-openpyxl
